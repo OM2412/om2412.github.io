@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T19:31:09.518Z",
+  "checkedAt": "2026-12-19T09:11:44.832Z",
   "repositories": [
     {
       "id": 1466727903,
@@ -33,6 +33,38 @@
       "archived": false,
       "visibility": "public",
       "size": 192
+    },
+    {
+      "id": 1502708571,
+      "fullName": "OM2412/InternProof",
+      "name": "InternProof",
+      "description": "Privacy-first internship scam detection with autonomous AI maintenance agents powered by Omega and Tirion.",
+      "source": "https://github.com/OM2412/InternProof",
+      "homepage": null,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-19T00:39:12Z",
+      "createdAt": "2026-12-19T00:38:19Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "visibility": "public",
+      "size": 8
+    },
+    {
+      "id": 1502649334,
+      "fullName": "OM2412/LearnOwl",
+      "name": "LearnOwl",
+      "description": null,
+      "source": "https://github.com/OM2412/LearnOwl",
+      "homepage": null,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-18T23:06:54Z",
+      "createdAt": "2026-12-18T23:05:58Z",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "visibility": "public",
+      "size": 28110
     },
     {
       "id": 1393337137,
